@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers
+sentence-transformers
+datasets
+matplotlib
+numpy
+Pillow
+tqdm
+scikit-learn
+opencv-python

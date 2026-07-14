@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Generated files
+outputs/
+*.pth
+*.pt
+
+# Dataset
+data/Flickr8k/Images/
+data/Flickr8k/captions.txt
+
+# OS
+.DS_Store
+Thumbs.db
