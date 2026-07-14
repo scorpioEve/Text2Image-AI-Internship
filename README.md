@@ -263,6 +263,23 @@ Classes
 - Triangle
 
 ---
+# 📦 Dataset Availability
+
+The project uses the **Flickr8k Dataset** and a **Synthetic Shape Dataset** for experimentation and model development.
+
+Due to GitHub repository size and storage limitations, **only a partial version of the datasets is included in this repository**. The uploaded data is intended to demonstrate the project structure and allow users to understand the preprocessing and training pipeline.
+
+The complete datasets are available through the Google Drive link below:
+
+**Dataset Download:**  
+**Google Drive:** <PASTE_YOUR_GOOGLE_DRIVE_LINK_HERE>
+
+Contents of the Drive folder:
+- Flickr8k Dataset (Complete)
+- Synthetic Shape Dataset
+- Additional resources (if applicable)
+
+> **Note:** The repository contains only a representative subset of the datasets to comply with GitHub storage constraints. All code has been developed and tested using the complete datasets available in the provided Google Drive link.
 
 # ⚙️ Installation
 
